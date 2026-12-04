@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //     // Input berat jeruk
+    //  let berat = prompt("Masukkan berat jeruk (gram):");
+
+    //  // Menghitung harga
+    //  let harga = berat / 100 * 500;
+
+    //  // Menghitung diskon 5%
+    //  let diskon = harga * 5 / 100;
+
+    //  // Menghitung total setelah diskon
+    //  let total = harga - diskon;
+
+    //  // Menampilkan hasil
+    //  alert("=====StrukBelanjaAnda=====\n" +
+    //      "Berat Jeruk: " + berat + " gram\n" +
+    //      "Harga Sebelum Diskon: Rp" + harga + "\n" +
+    //      "Diskon 5%: Rp" + diskon + "\n" +
+    //      "Total Setelah Diskon: Rp" + total
+    //  );
+
+     //soal 2//
+    //  let angka = Number (prompt ("masukkan bilangan bulat"))
+    //  function hitungAngka(angka) {
+    //  let satuan = angka % 10 // 123456,7
+    //  let puluhan = Math.floor ((angka & 100) / 10) //1234567 & 100 -67// 67 : 10 =6,7 // math 6
+    //  let ratusan = Math.floor ((angka & 1000)/100)
+    //  alert( "$(ratusan) $(puluhan) $(satuan)")
+
+    //  }
+    //  (hitungAngka(angka))
+
+    //soal 3//
+    let suhu =Number (prompt("masukkan suhu"))
+    function hitungSuhu () {
+    let celcius = (suhu - 32)/1.8  //fahren ke celcius
+    if (celcius > 300){
+        return "panas"
+    }else if (celcius < 250){
+        return "dingin"
+    }else{
+        return "normal"
+    }
+}
+alert (hitungSuhu ())
+     
+    </script>
+</body>
+</html>

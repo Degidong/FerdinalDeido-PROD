@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //no 1///
+function cariJuara() {
+    let jumlahJuara = 0;
+
+    for (let i = 1; i <= 15; i++) {
+        let nama = prompt("Masukkan nama siswa ke-" + i);
+        let mtk = Number(prompt("Nilai MTK"));
+        let indo = Number(prompt("Nilai INDO"));
+        let ingg = Number(prompt("Nilai INGG"));
+        let dpk = Number(prompt("Nilai DPK"));
+        let agama = Number(prompt("Nilai Agama"));
+        let kehadiran = Number(prompt("Kehadiran (%)"));
+
+        let total = mtk + indo + ingg + dpk + agama / 5;
+
+        if (total >= 475 && kehadiran == 100) {
+            console.log(nama + " memenuhi syarat juara kelas");
+            jumlahJuara++;
+        } else {
+            console.log(nama + " tidak memenuhi syarat");
+        }
+    }
+    if (jumlahJuara > 0) {
+        console.log("Jumlah siswa yang memenuhi syarat: " + jumlahJuara);
+    } else {
+        console.log("Tidak ada siswa yang memenuhi syarat juara kelas");
+    }
+}
+
+cariJuara();
+
+
+//no 2//
+function penjualanTiket() {
+
+    let hargaVIP = Number(prompt("masukkan harga tiket VIP"))
+    let hargaEks = Number(prompt("masukkan harga tiket Eksekutif"))
+    let hargaEko = Number(prompt("masukkan harga tiket Ekonomi"))
+
+    let vip = Number(prompt("masukkan jumlah tiket VIP terjual"))
+    let eks = Number(prompt("masukkan jumlah tiket Eksekutif terjual"))
+    let eko = Number(prompt("masukkan jumlah tiket Ekonomi terjual"))
+
+    let persenvip
+    let perseneks
+    let perseneko = 7
+
+    if (vip >= 35) {
+        persenvip = 25
+    } else if (vip >= 20) {
+        persenvip = 15
+    } else {
+        persenvip = 5
+    }
+
+    if (eks >= 40) {
+        perseneks = 20
+    } else if (eks >= 20) {
+        perseneks = 10
+    } else {
+        perseneks = 2
+    }
+
+    let pendapatanVIP = vip * hargaVIP
+    let pendapatanEks = eks * hargaEks
+    let pendapatanEko = eko * hargaEko
+
+    let untungVIP = pendapatanVIP * persenvip / 100
+    let untungEks = pendapatanEks * perseneks / 100
+    let untungEko = pendapatanEko * perseneko / 100
+
+    let totalTiket = vip + eks + eko
+    let totalUntung = untungVIP + untungEks + untungEko
+
+    alert(`Jumlah tiket VIP: ${vip}
+Jumlah tiket Eksekutif: ${eks}
+Jumlah tiket Ekonomi: ${eko}
+Total tiket: ${totalTiket}
+
+Keuntungan VIP: Rp${untungVIP}
+Keuntungan Eksekutif: Rp${untungEks}
+Keuntungan Ekonomi: Rp${untungEko}
+
+Total keuntungan: Rp${totalUntung}`)
+}
+
+penjualanTiket()
+
+    </script>
+</body>
+</html>

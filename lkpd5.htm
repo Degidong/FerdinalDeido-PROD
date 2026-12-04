@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       // soal 1//
+        for (let angka =1;angka <= 50; angka++) {
+            document.write (angka);
+        }
+
+       // soal 2//
+        let bilangan = 1;
+        while (bilangan <= 50) {
+        if (bilangan % 2 === 1) {
+            document.write (bilangan + "angka ganjil <br>");
+        }
+        
+        bilangan++;
+    }
+
+    //soal 3//
+    let bilangan1 =1;
+    while (bilangan1 <= 50) {
+        if (bilangan1 % 2 === 0) {
+            document.write (bilangan1 + "angka genap <br>");
+        }
+        bilangan1++;
+    }
+
+    //soal 4//
+    let bilangann = 1;
+    while (bilangann <= 50) {
+        if (bilangann % 2 === 0) {
+            document.write (bilangann + "angka genap <br>");
+        }else{
+            document.write (bilangann + "angka ganjil <br>");
+        }
+        bilangann ++;
+        
+    } 
+
+    //soal 5//
+    let i = 1;
+        let bilangannn;
+        let terbesar;
+        let terkecil;
+        let total = 0;
+
+        while (i <= 20) {
+            bilangannn = parseInt(prompt("Masukkan bilangan ke-" + i));
+
+            if (i == 1) {
+                terbesar = bilangannn;
+                terkecil = bilangannn;
+            } else {
+                if (bilangannn > terbesar) {
+                    terbesar = bilangannn;
+                }
+
+                if (bilangannn < terkecil) {
+                    terkecil = bilangannn;
+                }
+            }
+
+            total = total + bilangannn;
+            i++;
+        }
+
+        let rataRata = total / 20;
+
+        document.write("Bilangan terbesar: " + terbesar + "<br>");
+        document.write("Bilangan terkecil: " + terkecil + "<br>");
+        document.write("Rata-rata: " + rataRata);
+
+    
+        
+    </script>
+</body>
+</html>

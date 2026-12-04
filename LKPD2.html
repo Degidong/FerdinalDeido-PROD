@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //soal1//
+        // let nama = prompt("masukkan nama")
+        // let gaji_pokok = Number(prompt("masukkan gaji pokok"))
+        // let tunj = 0.20 * gaji_pokok
+        // let pjk = 0.15 * (gaji_pokok + tunj)
+        // let gaji_bersih = gaji_pokok + tunj - pjk
+        // alert ("========gaji karyawan========\n" +
+        // "nama : " + nama + "\n" +
+        // "gaji pokok : " + gaji_pokok + "\n" +
+        // " Tunjangan : " + tunj + "\n" +
+        // "pajak : " + pjk + "\n" +
+        // "gaji bersihnya adalah : " + gaji_bersih );
+
+        //soal 2 //
+        let jam = Number(prompt("masukkan jam")) 
+        let menit = Number(prompt("masukkan menit"))
+        let detik = Number(prompt("masukkan detik"))
+        let total = jam * 3600 + menit * 60 + detik
+        alert ("========total detik========\n" +
+            "jam : " + jam + "\n" +
+            "menit : " + menit + "\n" +
+            "detik : " + detik + "\n" +
+            "total detik : " + total);
+        
+
+
+        //soal3 3 //
+        let total_detik = Number(prompt("masukkan total detik")) 
+        let Jam = Math.floor ( total_detik/3600) //1,5//
+        let sisa_detik_jam = total_detik % 3600 // sisanya 1840//
+        let Menit = Math.floor (sisa_detik_jam / 60) //30.6//
+        let sisa_detik_menit = sisa_detik_jam % 60 //sisanya 40//
+        alert ("========total detik========\n" +
+            "jam : " + Jam + "\n" +
+            "menit : " + Menit + "\n" +
+            "detik : " + sisa_detik_menit + "\n" +
+            "total detik : " + total_detik);
+            
+    </script>
+</body>
+</html>
